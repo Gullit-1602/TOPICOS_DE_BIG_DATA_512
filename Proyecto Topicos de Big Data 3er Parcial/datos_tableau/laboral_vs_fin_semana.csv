@@ -1,0 +1,49 @@
+servicio,mes,nombre_mes,tipo_dia,dias,viajes,viajes_prom_dia,duracion_prom_min,distancia_prom_mi,tarifa_prom_usd
+Amarillo,1,Enero,Fin de semana,8,827286,103410.8,13.75,3.22,17.68
+Amarillo,1,Enero,Laboral,23,2414205,104965.4,15.05,3.16,17.99
+Amarillo,2,Febrero,Fin de semana,8,977685,122210.6,14.1,3.16,17.77
+Amarillo,2,Febrero,Laboral,20,2318211,115910.6,15.53,3.11,18.09
+Amarillo,3,Marzo,Fin de semana,10,1289053,128905.3,14.84,3.43,19.14
+Amarillo,3,Marzo,Laboral,21,2524906,120233.6,16.24,3.3,19.11
+Amarillo,4,Abril,Fin de semana,8,1000733,125091.6,15.29,3.47,19.1
+Amarillo,4,Abril,Laboral,22,2658309,120832.2,16.82,3.33,19.32
+Amarillo,5,Mayo,Fin de semana,9,1187079,131897.7,16.57,3.69,20.3
+Amarillo,5,Mayo,Laboral,22,2890593,131390.6,18.38,3.49,20.34
+Amarillo,6,Junio,Fin de semana,9,1146062,127340.2,16.76,3.9,21.25
+Amarillo,6,Junio,Laboral,21,2709310,129014.8,17.7,3.5,20.47
+Amarillo,7,Julio,Fin de semana,8,871068,108883.5,16.3,3.98,20.83
+Amarillo,7,Julio,Laboral,23,2610898,113517.3,17.42,3.52,20.21
+Amarillo,8,Agosto,Fin de semana,10,1031209,103120.9,16.68,4.03,20.47
+Amarillo,8,Agosto,Laboral,21,2136491,101737.7,17.54,3.74,20.02
+Amarillo,9,Septiembre,Fin de semana,8,1075600,134450.0,17.5,3.72,20.66
+Amarillo,9,Septiembre,Laboral,22,2747884,124903.8,19.03,3.6,20.94
+Amarillo,10,Octubre,Fin de semana,8,1013002,126625.3,17.57,3.72,20.33
+Amarillo,10,Octubre,Laboral,23,2915716,126770.3,19.12,3.53,20.17
+Amarillo,11,Noviembre,Fin de semana,10,1234195,123419.5,17.0,3.6,19.33
+Amarillo,11,Noviembre,Laboral,20,2395237,119761.9,19.1,3.49,19.56
+Amarillo,12,Diciembre,Fin de semana,8,1062930,132866.3,17.53,3.56,21.96
+Amarillo,12,Diciembre,Laboral,23,2971362,129189.7,19.49,3.52,22.61
+Verde,1,Enero,Fin de semana,8,9027,1128.4,13.05,2.9,16.92
+Verde,1,Enero,Laboral,23,35721,1553.1,13.76,2.67,16.41
+Verde,2,Febrero,Fin de semana,8,9757,1219.6,13.48,3.05,17.65
+Verde,2,Febrero,Laboral,20,33215,1660.8,14.41,2.73,16.32
+Verde,3,Marzo,Fin de semana,10,12669,1266.9,14.57,3.24,18.92
+Verde,3,Marzo,Laboral,21,34486,1642.2,15.44,2.89,17.11
+Verde,4,Abril,Fin de semana,8,10604,1325.5,14.84,3.25,18.83
+Verde,4,Abril,Laboral,22,37044,1683.8,15.64,2.97,17.69
+Verde,5,Mayo,Fin de semana,9,12407,1378.6,15.47,3.37,20.02
+Verde,5,Mayo,Laboral,22,38625,1755.7,16.1,2.97,18.15
+Verde,6,Junio,Fin de semana,9,11910,1323.3,15.64,3.45,19.68
+Verde,6,Junio,Laboral,21,34159,1626.6,16.33,3.17,18.43
+Verde,7,Julio,Fin de semana,8,10077,1259.6,15.87,3.75,19.86
+Verde,7,Julio,Laboral,23,35448,1541.2,16.49,3.3,17.33
+Verde,8,Agosto,Fin de semana,10,12347,1234.7,16.22,3.91,21.28
+Verde,8,Agosto,Laboral,21,31278,1489.4,16.94,3.65,19.06
+Verde,9,Septiembre,Fin de semana,8,10508,1313.5,16.99,3.74,20.89
+Verde,9,Septiembre,Laboral,22,35809,1627.7,17.88,3.53,18.66
+Verde,10,Octubre,Fin de semana,8,10156,1269.5,15.9,3.56,19.78
+Verde,10,Octubre,Laboral,23,36478,1586.0,17.3,3.28,17.38
+Verde,11,Noviembre,Fin de semana,10,12636,1263.6,15.1,3.33,18.59
+Verde,11,Noviembre,Laboral,20,31500,1575.0,17.58,3.3,16.51
+Verde,12,Diciembre,Fin de semana,8,9130,1141.3,15.1,3.25,18.14
+Verde,12,Diciembre,Laboral,23,36096,1569.4,16.96,3.15,16.46
